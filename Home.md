@@ -15,7 +15,7 @@ The Main page also offers three use cases – proteins, whose partial atomic cha
 
 # Calculation results page
 
-The result page includes information about the charge calculation process, a visualisation of the charged structure and a download data section. (_TODO inak prepísať_)
+The result page includes information about the charge calculation process, a visualisation of the charged structure and a download data section. 
 
 
 ## Information about the charge calculation process
