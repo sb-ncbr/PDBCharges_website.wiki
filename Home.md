@@ -1,7 +1,7 @@
 # Overview
 ![image](https://github.com/user-attachments/assets/1b6cef36-d80e-495a-a49a-b157e5eeb67e)
 
-**PDBCharges** is a web application providing partial atomic charges of protein structures from the [Protein Data Bank](https://onlinelibrary.wiley.com/doi/full/10.1002/pro.3289). The charges are computed by the [the semiempirical quantum mechanical methods GFN1-xTB](https://pubs.acs.org/doi/10.1021/acs.jctc.7b00118) and reproduce the PBE0/TZVP/CM5 charges. Before computation of the charges, hydrogens are added to the structure by [MoleculeKit](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00049) and TODO at pH 7.2. This website is free and open to all users, and no login is required. Source codes are freely available at [GitHub](https://github.com/sb-ncbr/PDBCharges_website).
+**PDBCharges** is a web application providing partial atomic charges of protein structures from the [Protein Data Bank](https://onlinelibrary.wiley.com/doi/full/10.1002/pro.3289). The charges are computed by the [the semiempirical quantum mechanical methods GFN1-xTB](https://pubs.acs.org/doi/10.1021/acs.jctc.7b00118) and reproduce the PBE0/TZVP/CM5 charges. Before computation of the charges, hydrogens are added to the structure by [MoleculeKit](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00049) and TODO at pH 7.2. This website is free and open to all users and there is no login requirement. Source codes are freely available at [GitHub](https://github.com/sb-ncbr/PDBCharges_website).
 
 
 # Main Page
