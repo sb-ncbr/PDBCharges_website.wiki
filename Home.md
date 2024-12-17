@@ -37,6 +37,16 @@ The ”Download charges and protonated structure” button allows the user to do
 * mmCIF file contains coordinates of the protonated structure and partial atomic charges.
 * Json file containing possible warning messages for individual residues. These warnings alert the user that the structure or calculated partial atomic charges may be incorrect. 
 
+
+# Charge calculation process
+The calculation of partial atomic charges has three phases:
+
+1) Preparation of the structure
+2) Optimisation of hydrogens
+3) Calculation of partial atomic charges
+
+
+
 # Limitations
 
 * **PDBCharges** cannot provide charges for structures that cannot be saved in the PDB file (contain more then 99999 atom).
