@@ -39,6 +39,8 @@ The ”Download charges and protonated structure” button allows the user to do
 
 # Limitations
 
+* **PDBCharges** cannot provide charges for structures that cannot be saved in the PDB file (contain more then 99999 atom).
+
 # Browser compatibility
 
 | OS      | Version      | Chrome | Firefox | Edge | Safari |
