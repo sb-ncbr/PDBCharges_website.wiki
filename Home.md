@@ -9,7 +9,7 @@ The main page allows uploading the chosen structure from PDB. The structure must
 
 ![image](https://github.com/user-attachments/assets/c5053bac-e63e-4a64-8d72-e6e852361c93)
 
-The PDB ID of the proteins can be obtained directly from PDB. Here, you can search for your protein. Examples of PDB IDs, which are accepted by PDBCharges: 1alf, 2pws, or 6wlv. PDB ID can be lowercase or uppercase. 
+The PDB ID of the protein can be obtained directly from PDB. Here, you can search for your protein. Examples of PDB IDs, which are accepted by PDBCharges: 1alf, 2pws, or 6wlv. PDB ID can be lowercase or uppercase. 
 
 By clicking on the "Get charges" button, the user is redirected to the results page for that protein. 
 
