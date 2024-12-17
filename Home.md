@@ -24,49 +24,18 @@ The result page includes visualisation of the charged structure and a download d
 
 **PDBCharges** integrates Mol* viewer [Sehnal2021](https://doi.org/10.1093/nar/gkab314) to show the calculated charges. The user can select three different visualisation modes:
 
-* Cartoon (Figure 1, left), in which the colour of individual amino acids is determined by the sum of charges on its atoms.
-* Surface (Figure 1, middle), in which the protein surface is coloured by partial atomic charges of the nearest atom.
-* Ball & Stick (Figure 1, right), in which the individual atoms are coloured according to their partial atomic charges.
-
-
-![image](https://github.com/user-attachments/assets/b17a0fec-b2f6-471c-983d-590714d132bc)
-![image](https://github.com/user-attachments/assets/44eaf908-14bb-4722-b039-0eedf4565a04)
-![image](https://github.com/user-attachments/assets/c44860ce-2a0b-4494-83f5-84a5cda72c15)
-
-> Figure 1: Visualization of PIN5 protein partial atomic charges (UniProt code Q9FFD0): Cartoon mode (left), Surface mode (middle), Ball & Stick mode (right).
+* Cartoon, in which the colour of individual amino acids is determined by the sum of charges on its atoms.
+* Surface, in which the protein surface is coloured by partial atomic charges of the nearest atom.
+* Ball & Stick, in which the individual atoms are coloured according to their partial atomic charges.
 
 The redder the colour, the more negative the charge, and the bluer the colour, the more positive the charge. The colouring can be relative (according to the highest absolute value of a computed charge) or absolute (the user can specify the range).
 
-
 # Results download
 
-The ”Download charges and protonated structure” button allows the user to download a ZIP file containing four files, specifically:
+The ”Download charges and protonated structure” button allows the user to download a ZIP file containing two files, specifically:
 
-* PDB file contains coordinates of the protonated structure in PDB format.
-* mmCIF file contains coordinates of the protonated protein in mmCIF format and calculated charges. In particular, it defines the following categories:
-
-```
-
-```
-
-* TXT file contains charges of atoms present in the protonated structure. Spaces separate individual values. The charges are ordered by indices of the atoms for which they were computed.
-
-* PQR file contains information about the coordinates and charges of the protonated structure. It is similar to PDB, with the two last columns changed to partial atomic charge and atomic radius.
-
-```
-
-```
-
-The PQR file can also be used to visualize charges in other software tools. For example, in PyMol, the structure can be coloured according to its charges this way:
-
-```
-alter all, b=partial_charge cmd.spectrum("b", "blue_white_red", "all", minimum=-1, maximum=1)
-```
-or this way:
-
-```
-cmd.spectrum("partial_charge", "blue_white_red", "all", minimum=-1, maximum=1)
-```
+* mmCIF file contains coordinates of the protonated structure and partial atomic charges.
+* Json file containing possible warning messages for individual residues. These warnings alert the user that the structure or calculated partial atomic charges may be incorrect. 
 
 # Limitations
 
@@ -74,7 +43,7 @@ cmd.spectrum("partial_charge", "blue_white_red", "all", minimum=-1, maximum=1)
 
 | OS      | Version      | Chrome | Firefox | Edge | Safari |
 |---------|--------------|--------|---------|------|--------|
-| Linux   | Fedora 37    |        |         |      |        |
+| Linux   | Ubuntu 24.04 |   131  |   133   |      |  n/a   |
 | Windows | Windows 10   |        |         |      |        |
 | MacOS   | Big Sur 11.6 |        |         |      |        |
 
