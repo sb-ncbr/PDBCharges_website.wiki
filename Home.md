@@ -18,13 +18,7 @@ The Main page also offers three use cases – proteins, which partial atomic cha
 
 # Calculation results page
 
-The result page includes information about the charge calculation process, a visualisation of the charged structure and a download data section. 
-
-
-## Information about the charge calculation process
-
-At the top of the page, there is information about the structure, namely the PDB ID of the molecule, Number of atoms, Number of atoms with uncalculated charge and Total charge. (Figure xx)
-
+The result page includes visualisation of the charged structure and a download data section. 
 
 ## Visualization of the structure
 
