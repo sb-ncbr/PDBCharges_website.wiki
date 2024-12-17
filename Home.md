@@ -29,6 +29,12 @@ The result page includes visualisation of the charged structure and a download d
 * Ball & Stick (Figure 1, right), in which the individual atoms are coloured according to their partial atomic charges.
 
 
+![image](https://github.com/user-attachments/assets/b17a0fec-b2f6-471c-983d-590714d132bc)
+![image](https://github.com/user-attachments/assets/44eaf908-14bb-4722-b039-0eedf4565a04)
+![image](https://github.com/user-attachments/assets/c44860ce-2a0b-4494-83f5-84a5cda72c15)
+
+> Figure 1: Visualization of PIN5 protein partial atomic charges (UniProt code Q9FFD0): Cartoon mode (left), Surface mode (middle), Ball & Stick mode (right).
+
 The redder the colour, the more negative the charge, and the bluer the colour, the more positive the charge. The colouring can be relative (according to the highest absolute value of a computed charge) or absolute (the user can specify the range).
 
 
