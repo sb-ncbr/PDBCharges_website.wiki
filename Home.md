@@ -59,7 +59,7 @@ The calculation of partial atomic charges has three phases:
 | OS      | Version      | Chrome | Firefox | Edge | Safari |
 |---------|--------------|--------|---------|------|--------|
 | Linux   | Ubuntu 24.04 |   131  |   133   | 131  |  n/a   |
-| Windows | Windows 10   |        |         |      |        |
+| Windows | Windows 11   |        |   133   | 133  |        |
 | MacOS   | Big Sur 11.6 |        |         |      |        |
 
 
