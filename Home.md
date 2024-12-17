@@ -22,7 +22,7 @@ The result page includes visualisation of the charged structure and a download d
 
 ## Visualization of the structure
 
-**PDBCharges** integrates Mol* viewer [Sehnal2021](https://doi.org/10.1093/nar/gkab314) to show the calculated charges. The user can select three different visualisation modes:
+**PDBCharges** integrates Mol* viewer ([Sehnal2021](https://doi.org/10.1093/nar/gkab314)) to show the calculated charges. The user can select three different visualisation modes:
 
 * Cartoon, in which the colour of individual amino acids is determined by the sum of charges on its atoms.
 * Surface, in which the protein surface is coloured by partial atomic charges of the nearest atom.
