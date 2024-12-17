@@ -41,9 +41,11 @@ The ”Download charges and protonated structure” button allows the user to do
 # Charge calculation process
 The calculation of partial atomic charges has three phases:
 
-1) Preparation of the structure
-2) Optimisation of hydrogens
-3) Calculation of partial atomic charges
+1) Preparation of the structure, in which the structure is first fixed using PDBFixer and then hydrogens are added to it using the Hydride and MoleculeKit libraries. The formal charges of the protein are determined by the Moleculekit library. The formal charges of heteroresidues are taken from the CCD dictionary and enriched with charges from Dimorphite-DL.
+
+2) Optimization of hydrogens, in which the positions of the added hydrogens are optimized using the GFN-FF force-field. A divide-and-conquer approach is used for speed-up.
+
+3) Calculation of partial atomic charges, in which partial atomic charges are calculated for the structure. The charges are computed by the [semiempirical quantum mechanical methods GFN1-xTB](https://pubs.acs.org/doi/10.1021/acs.jctc.7b00118) and reproduce the PBE0/TZVP/CM5 charges. A divide and conquer approach is used for the acceleration.
 
 
 
