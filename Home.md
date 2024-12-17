@@ -1,15 +1,19 @@
 # Overview
 
-**PDBCharges** is a web application providing partial atomic charges of protein structures from the [Protein Data Bank](https://onlinelibrary.wiley.com/doi/full/10.1002/pro.3289). The charges are computed by the [semiempirical quantum mechanical methods GFN1-xTB](https://pubs.acs.org/doi/10.1021/acs.jctc.7b00118) and reproduce the PBE0/TZVP/CM5 charges. Before computation of the charges, hydrogens are added to the structure by [Hydride](https://almob.biomedcentral.com/articles/10.1186/s13015-022-00215-x) and [MoleculeKit](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00049) at pH 7.2. The positions of the added hydrogens are optimized using the [GFN-FF force-field](https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202004239). 
+**PDBCharges** is a web application providing partial atomic charges of protein structures from the [Protein Data Bank](https://onlinelibrary.wiley.com/doi/full/10.1002/pro.3289). The charges are computed by the [semiempirical quantum mechanical methods GFN1-xTB](https://pubs.acs.org/doi/10.1021/acs.jctc.7b00118) and reproduce the PBE0/TZVP/CM5 charges. Before computation of the charges, hydrogens are added to the structure by [Hydride](https://almob.biomedcentral.com/articles/10.1186/s13015-022-00215-x) and [MoleculeKit](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00049) at pH 7.2. The positions of the added hydrogens are also optimized using the [GFN-FF force-field](https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202004239). 
 
 
 # Main Page
 
-The main page allows uploading the chosen structure from the [Protein Data Bank](https://onlinelibrary.wiley.com/doi/full/10.1002/pro.3289). At the centre of the main page, the panel for uploading molecules of one molecular structure at a time is placed. The structure must be defined by its PDB Entry (PDB ID). This specific entry can be obtained from the PDB database by searching the protein of your interest. 
+The main page allows uploading the chosen structure from PDB. The structure must be defined by its PDB ID:
 
-By clicking on the “Get charges” button, the computation of charges starts using the default settings (_i.e., physiological pH 7.2 ???_). Subsequently, the user is redirected to the result page.
+![image](https://github.com/user-attachments/assets/c5053bac-e63e-4a64-8d72-e6e852361c93)
 
-The Main page also offers three use cases – proteins, whose partial atomic charges provide interesting information for the research community.
+The PDB ID of the proteins can be obtained directly from PDB. Here, you can search for your protein. Examples of PDB IDs, which are accepted by PDBCharges: 1alf, 2pws, or 6wlv. PDB ID can be lowercase or uppercase. 
+
+By clicking on the "Get charges" button, the user is redirected to the results page for that protein. 
+
+The Main page also offers three use cases – proteins, which partial atomic charges provide interesting information for the research community.
 
 
 # Calculation results page
