@@ -43,7 +43,7 @@ The ”Download charges and protonated structure” button allows the user to do
 
 | OS      | Version      | Chrome | Firefox | Edge | Safari |
 |---------|--------------|--------|---------|------|--------|
-| Linux   | Ubuntu 24.04 |   131  |   133   |      |  n/a   |
+| Linux   | Ubuntu 24.04 |   131  |   133   | 131  |  n/a   |
 | Windows | Windows 10   |        |         |      |        |
 | MacOS   | Big Sur 11.6 |        |         |      |        |
 
