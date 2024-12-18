@@ -6,4 +6,3 @@
 * [Limitations](https://github.com/sb-ncbr/PDBCharges_website/wiki#limitations)
 * [Browser compatibility](https://github.com/sb-ncbr/PDBCharges_website/wiki#browser-compatibility)
 * [Bug reporting](https://github.com/sb-ncbr/PDBCharges_website/wiki#bug-reporting)
-* [References](https://github.com/sb-ncbr/PDBCharges_website/wiki#references)
