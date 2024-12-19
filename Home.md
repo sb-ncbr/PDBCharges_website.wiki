@@ -89,6 +89,13 @@ _sb_ncbr_partial_atomic_charges.charge              # partial atomic charge
 
 * **PQR** file contains information about the coordinates and charges of the protonated structure. It is similar to the PDB file, with two more columns. The first column contains values of partial atomic charge and the second atomic radius.
 
+```
+ATOM      1  N   MET     1     -23.494 -19.088  -2.588 -0.7600 2.0000
+ATOM      2  CA  MET     1     -22.509 -19.864  -3.374 -0.1289 2.0000
+ATOM      3  C   MET     1     -21.922 -18.915  -4.401  0.6910 1.7000
+ATOM      4  CB  MET     1     -23.176 -21.067  -4.061 -0.4312 2.0000
+ATOM      5  O   MET     1     -22.699 -18.157  -4.963 -0.6850 1.4000
+```
 
 # Charge calculation process
 The calculation of partial atomic charges has three phases:
