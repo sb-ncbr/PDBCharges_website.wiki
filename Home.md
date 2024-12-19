@@ -87,7 +87,7 @@ _sb_ncbr_partial_atomic_charges.charge              # partial atomic charge
 
 * **TXT** file contains charges of atoms present in the protonated structure. Individual values are separated by spaces. The charges are ordered by indices of the atoms for which they were computed.
 
-* **PQR** file contains information about the coordinates and charges of the protonated structure. It is similar to the PDB file, with two more columns. The first column contains values of partial atomic charge and the second atomic radius.
+* **PQR** file contains information about the coordinates and charges of the protonated structure. It is similar to PDB, with the two last columns changed to partial atomic charge and atomic radius.
 
 ```
 ATOM      1  N   MET     1     -23.494 -19.088  -2.588 -0.7600 2.0000
