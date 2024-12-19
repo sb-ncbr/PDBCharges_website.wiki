@@ -55,8 +55,25 @@ _sb_ncbr_partial_atomic_charges.charge
 ...
 ```
 
-* **Json** file containing possible warning messages for individual residues. These warnings alert the user that the structure or calculated partial atomic charges may be incorrect. 
+* **Json** file containing possible warning messages for individual residues. These warnings alert the user that the structure or calculated partial atomic charges may be incorrect.  Details regarding warnings for partial charges calculation are provided in the JSON file. This section includes details about residue identification and errors encountered during the process.
 
+Example 2jt9:
+```
+[
+    {
+        "chain_id": "A",
+        "residue_id": 1,
+        "residue_name": "ABU",
+        "warning": "Atom(s) O were added by PDBFixer. Charge calculation failed for atom(s) O."
+    },
+    {
+        "chain_id": "A",
+        "residue_id": 7,
+        "residue_name": "ACA",
+        "warning": "Atom(s) O were added by PDBFixer. Mapping of formal charges from Dimorphite-DL and CCD to residue failed and therefore the residue is left neutral."
+    }
+]
+```
 
 # Charge calculation process
 The calculation of partial atomic charges has three phases:
