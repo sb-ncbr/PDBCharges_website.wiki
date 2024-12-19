@@ -92,7 +92,7 @@ The computing part has its own [repository](https://github.com/sb-ncbr/PDBCharge
 # Limitations
 
 * **PDBCharges** cannot provide partial atomic charges for structures that cannot be saved in the PDB file because they contain more than 99999 atoms. Note that structures are often stored in the PDB database without hydrogens. However, the limit of 99999 atoms is for a structure with added hydrogens. 
-* **PDBCharges** cannot provide partial atomic charges for structures that have structure or format errors. Such structures usually cannot be processed by the libraries used (e.g. MoleculeKit) or alternatively the partial atomic charge calculation does not converge for the affected atoms. If the structure is not processable by some library, the user will not receive any data. In case it just did not converge the partial atomic charge calculation for some atoms, the user will know this in the Summary information on the Results page.
+* **PDBCharges** cannot provide partial atomic charges for structures that have structure or format errors. Such structures usually cannot be processed by the libraries used (e.g. MoleculeKit) or alternatively the partial atomic charge calculation does not converge for the affected atoms. If the structure is not processable by a computational library, the user is informed and receives no results. In case the partial atomic charge calculation for some atoms has not been converged, the user is informed in the Summary information on the Results page.
 
 # Browser compatibility
 
