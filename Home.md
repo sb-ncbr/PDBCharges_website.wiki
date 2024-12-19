@@ -20,6 +20,12 @@ The Main page also offers three use cases – proteins, which partial atomic cha
 
 The result page includes visualisation of the charged structure and a download data section. 
 
+## Summary information about the structure and its partial atomic charges
+This information consists of the PDB ID of the structure, its number of atoms, total charge and number of atoms for which the partial atomic charge calculation failed. An example of the information is the following:
+
+![image](https://github.com/user-attachments/assets/0d3645a2-9cad-4f69-ab9a-d867c22fd5aa)
+
+
 ## Visualization of the structure
 
 **PDBCharges** integrates [Mol* viewer](https://doi.org/10.1093/nar/gkab314) to show the calculated charges. The user can select three different visualisation modes:
@@ -87,6 +93,7 @@ The computing part has its own [repository](https://github.com/sb-ncbr/PDBCharge
 
 * **PDBCharges** cannot provide charges for structures that cannot be saved in the PDB file (containing more than 99999 atoms).
 * **PDBCharges** cannot provide charges for structures with serious errors.
+* **PDBCharges** TODO
 
 # Browser compatibility
 
