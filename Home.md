@@ -53,9 +53,8 @@ _sb_ncbr_partial_atomic_charges.charge              # partial atomic charge
 ...
 ```
 
-* **Json** file containing possible warning messages for individual residues. These warnings alert the user that the structure or calculated partial atomic charges may be incorrect.  Details regarding warnings for partial charges calculation are provided in the JSON file. This section includes details about residue identification and errors encountered during the process.
+* **Json** file containing possible warning messages for individual residues. These warnings alert the user that the structure or calculated partial atomic charges may be incorrect. Details regarding warnings for partial charges calculation are provided in the JSON file. This section includes details about residue identification and warnings encountered during the process.
 
-Example 2jt9:
 ```
 [
     {
@@ -81,6 +80,8 @@ The calculation of partial atomic charges has three phases:
 2) Optimization of hydrogens, in which the positions of the added hydrogens are optimized using the [GFN-FF force field](https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202004239). A divide-and-conquer approach is used to speed up the process.
 
 3) The calculation of the partial atomic charges involves determining these charges for the structure using [GFN1-xTB](https://pubs.acs.org/doi/10.1021/acs.jctc.7b00118), the semiempirical quantum mechanical method. This approach reproduces the PBE0/TZVP/CM5 charge values. A divide-and-conquer strategy is used in the process to enhance computational efficiency.
+
+The computing part has its own [repository](https://github.com/sb-ncbr/PDBCharges).
 
 # Limitations
 
