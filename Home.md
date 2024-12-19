@@ -34,7 +34,27 @@ The redder the colour, the more negative the charge, and the bluer the colour, t
 
 The _Download charges and protonated structure_ button allows the user to download a **ZIP file** containing two files, specifically:
 
-* **mmCIF** file contains coordinates of the protonated structure and partial atomic charges.
+* **mmCIF** file contains coordinates of the protonated structure and partial atomic charges. Details regarding partial charges are provided at the end of the mmCIF file. This section contains information about the calculation methods, atom identification, and the partial atomic charges of the atoms within the molecule. 
+
+Example 2jt9:
+
+```
+loop_
+_sb_ncbr_partial_atomic_charges_meta.id
+_sb_ncbr_partial_atomic_charges_meta.type
+_sb_ncbr_partial_atomic_charges_meta.method
+1 'QM' 'GFN1-xTB/CM5 (with cutoff)'
+
+loop_
+_sb_ncbr_partial_atomic_charges.type_id
+_sb_ncbr_partial_atomic_charges.atom_id
+_sb_ncbr_partial_atomic_charges.charge
+1 1 -0.6462
+1 2  0.0888
+1 3  0.4992
+...
+```
+
 * **Json** file containing possible warning messages for individual residues. These warnings alert the user that the structure or calculated partial atomic charges may be incorrect. 
 
 
