@@ -21,7 +21,7 @@ The Main page also offers three use cases – proteins, which partial atomic cha
 The result page includes visualisation of the charged structure and a download data section. 
 
 ## Summary information about the structure and its partial atomic charges
-This information consists of the PDB ID of the structure, its number of atoms, total charge and number of atoms for which the partial atomic charge calculation failed. An example of the information is the following:
+This information consists of the PDB ID of the structure, its number of atoms, total charge and number of atoms for which the partial atomic charge calculation failed (see Limitations). An example of the information is the following:
 
 ![image](https://github.com/user-attachments/assets/0d3645a2-9cad-4f69-ab9a-d867c22fd5aa)
 
