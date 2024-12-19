@@ -84,6 +84,12 @@ _sb_ncbr_partial_atomic_charges.charge              # partial atomic charge
 ]
 ```
 
+
+* **TXT** file contains charges of atoms present in the protonated structure. Individual values are separated by spaces. The charges are ordered by indices of the atoms for which they were computed.
+
+* **PQR** file contains information about the coordinates and charges of the protonated structure. It is similar to PDB, with the two last columns changed to partial atomic charge and atomic radius.
+
+
 # Charge calculation process
 The calculation of partial atomic charges has three phases:
 
@@ -98,6 +104,7 @@ The computing part has its own [repository](https://github.com/sb-ncbr/PDBCharge
 # Limitations
 
 * **PDBCharges** cannot provide partial atomic charges for structures that cannot be saved in the PDB file because they contain more than 99999 atoms. Note that structures are often stored in the PDB database without hydrogens. However, the limit of 99999 atoms is for a structure with added hydrogens. 
+
 * **PDBCharges** cannot provide partial atomic charges for structures that have structure or format errors. Such structures usually cannot be processed by the libraries used (e.g. MoleculeKit) or alternatively the partial atomic charge calculation does not converge for the affected atoms. If the structure is not processable by a computational library, the user is informed and receives no results. In case the partial atomic charge calculation for some atoms has not been converged, the user is informed in the Summary information on the Results page.
 
 # Browser compatibility
