@@ -29,7 +29,7 @@ The result page includes visualisation of the charged structure and a download d
 ## Summary information about the structure and its partial atomic charges
 This information consists of the PDB ID of the structure, its number of atoms, total charge and number of atoms for which the partial atomic charge calculation failed (see Limitations). An example of the information is the following:
 
-![image](https://github.com/user-attachments/assets/0d3645a2-9cad-4f69-ab9a-d867c22fd5aa)
+![image](https://github.com/user-attachments/assets/2bd520b1-077d-412a-9128-68a1458e47d3)
 
 
 ## Visualization of the structure
@@ -40,7 +40,36 @@ This information consists of the PDB ID of the structure, its number of atoms, t
 * **Surface**, in which partial atomic charges of the nearest atom colour the protein surface.
 * **Ball & Stick**, in which the individual atoms are coloured according to their partial atomic charges.
 
-The redder the colour, the more negative the charge, and the bluer the colour, the more positive the charge. The colouring can be relative (according to the highest absolute value of a computed charge) or absolute (the user can specify the range).
+It is also possible to hide water molecules (**Show water**) for a clearer view of protein structure. This is especially recommended for surface visualization of protein molecules. 
+
+![image](https://github.com/user-attachments/assets/d1d4c38a-6d2c-446f-9f78-ca91dd151f5d)
+Figure 1: Visualisation of the molecule with PDB entry 1uzv in the surface mode **with** (left) and **without** (right) water molecule.
+
+Users can select from various methods to colour the molecule to suit their specific application needs.
+* **Structure (chain ID)**, in which colour is set by chain ID. 
+* **Structure (uniform)**, in which colour is set by element symbol.
+* **Charges (relative)**, in which colour is set according to the highest absolute value of a computed charge.
+* **Charges (absolute)**, in which colour is set by the user, who specifies the range.
+
+The **Highlight charge differences** option enables users to visually identify and compare areas in the molecule with similar charges. Recommended for cartoon models.
+
+
+The redder the colour, the more negative the charge, and the bluer the colour, the more positive the charge. Atoms that did not converge using the QM partial atomic charge calculation are coloured green. 
+
+## Sequence 
+
+A panel displaying a sequence is at the top of the  Mol* viewer. The panel always displays only the sequence for the selected chain, which can be set using the chain ID. If an atom in a residue or ligand has a warning that the residue or ligand will turn red.
+
+![image](https://github.com/user-attachments/assets/dec28094-eacc-47db-bcf8-fba14ec69683)
+Figure 2: Visualisation of the molecule with PDB entry 1uzv. The sequence is displayed at the top of the Mol* viewer.
+
+## Table of residual warnings 
+
+The _Show Residual Warnings_ button allows users to display a table with warnings related to optimization and atomic charge calculations. This table consists of five rows. The columns labelled "Chain ID," "Residue ID," and "Residue Name" indicate the specific location of each issue. There is also a "Warnings" row that provides more detailed information about each problem. Additionally, users can click the Show button next to each warning to focus on the problematic area within the molecule. It is also possible to use the **search** function, which is located above the table, to allow a quick search in the results.
+
+![image](https://github.com/user-attachments/assets/98f8add6-5abd-46a5-a122-2e7589856292)
+
+
 
 # Results download
 
@@ -98,21 +127,26 @@ ATOM      5  O   MET     1     -22.699 -18.157  -4.963 -0.6850 1.4000
 ```
 
 # Charge calculation process
-The calculation of partial atomic charges has three phases:
+The calculation of partial atomic charges has five phases:
 
-1) Structure preparation involves multiple steps. Initially, the structure is corrected using [PDBFixer](https://github.com/openmm/PDBFixer). Hydrogens are then added with the [Hydride](https://almob.biomedcentral.com/articles/10.1186/s13015-022-00215-x) and [MoleculeKit](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00049) libraries. The formal charges of the protein are determined using the Moleculekit library, while charges for hetero-residues, obtained from the [CCD](https://doi.org/10.1093/bioinformatics/btu789) dictionary, are enriched with charges from [Dimorphite-DL](https://doi.org/10.1186/s13321-019-0336-9).
+1) In the first step, the PDBFixer and OpenMM libraries identify and correct structural issues that could degrade the accuracy of partial atomic charge calculations. Specifically, this process involves adding missing heavy atoms to the structure and selecting one position for atoms with multiple alternate positions listed. If the protein structure contains hydrogens, they are removed in this step to ensure consistency in the results.
 
-2) Optimization of hydrogens, in which the positions of the added hydrogens are optimized using the [GFN-FF force field](https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202004239). A divide-and-conquer approach is used to speed up the process.
+2) To accurately add hydrogens to hetero-residues, it is necessary first to determine the protonation states of their titratable functional groups. The protonation states are obtained from the Chemical Component Dictionary (CCD) and then supplied by the Dimorphite-DL library. Once we have the information on the protonation states, the Hydride library assigns the hydrogens to the hetero-residues for physiological pH 7.2.
 
-3) The calculation of the partial atomic charges involves determining these charges for the structure using [GFN1-xTB](https://pubs.acs.org/doi/10.1021/acs.jctc.7b00118), the semiempirical quantum mechanical method. This approach reproduces the PBE0/TZVP/CM5 charge values. A divide-and-conquer strategy is used in the process to enhance computational efficiency.
+3) Protonation states are determined and hydrogens are added to standard residues using the MoleculeKit library, which is built on the PDB2PQR/PROPKA3 library.mMoleculeKit cannot add hydrogens to hetero-residues. Fortunately, it considers hetero-residues with hydrogens added in the previous step when calculating protonation states. Hydrogens are added for physiological pH 7.2.
+
+4) The added hydrogens are optimised by the GFN-Force-Field. The calculation of the partial atomic charges is sensitive to the quality of the structure, and thus, the optimisation of the hydrogen positions improves the accuracy of the resulting charges. Moreover, hydrogens are added to the structure by two different libraries, and the optimisation unifies how hydrogen is placed. A Cover approach was used to speed up this step, which is described further in the following paragraph.
+
+5) The calculation of partial atomic charges is performed using the semi-empirical quantum mechanical method GFN1-xTB, which, together with the GFN-Force-Field, belongs to the family of extended tight-binding quantum chemistry methods whose theory is derived from density functional theory. These methods are available in the xtb package. The GFN1-xTB method is applicable to all atoms in the periodic table up to radon and can, therefore, be used for variable structures such as those in PDB. The GFN1-xTB method reproduces the PBE0/TZVP/CM5 charges. To overcome the issue of computation complexity, PDBCharges uses the Cover approach, which divides the molecule into smaller regions. Then, the computation is carried out independently for each region. The calculated charges are then provided to the user via the PDBCharges web application.
 
 The computing part has its own [repository](https://github.com/sb-ncbr/PDBCharges).
 
 # Limitations
 
-* **PDBCharges** cannot provide partial atomic charges for structures that cannot be saved in the PDB file because they contain more than 99999 atoms. Note that structures are often stored in the PDB database without hydrogens. However, the limit of 99999 atoms is for a structure with added hydrogens. 
+* The MoleculeKit library is based on the PDB2PQR/PROPKA3 library, which can only handle structures in PDB format. If a structure is not available in this format, users will be notified on the landing page that charge calculations cannot be performed.
+* The charges are calculated only for the first model if multiple models are available for a structure (typically structures determined by NMR).
+* Several issues may occur during the calculation, such as non-convergence of hydrogen optimization or quantum-mechanical charge calculation. However, due to the Cover approach, these problems are only local, and the results for the rest of the structure remain unaffected. Users are informed of any problems on the results page. Information about the issues is also included in the downloaded partial atomic charge files in JSON format.
 
-* **PDBCharges** cannot provide partial atomic charges for structures that have structure or format errors. Such structures usually cannot be processed by the libraries used (e.g. MoleculeKit) or alternatively the partial atomic charge calculation does not converge for the affected atoms. If the structure is not processable by a computational library, the user is informed and receives no results. In case the partial atomic charge calculation for some atoms has not been converged, the user is informed in the Summary information on the Results page.
 
 # Browser compatibility
 
