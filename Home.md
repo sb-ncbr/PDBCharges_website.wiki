@@ -161,9 +161,9 @@ Moleculekit is a library that offers object-oriented classes and methods for man
 <hr style="border: 0.5px solid;">
 
 ### Standalone software
-**xtb**
+**XTB**
 
-Xtb is a semiempirical quantum chemistry software package based on the extended tight-binding (xTB) method. It is designed to provide efficient and accurate approximate quantum mechanical calculations for molecular systems (Bannwarth2021). One of the main advantages of using it for PDBcharges is its high configurability, offering several levels of theory, including gfn-ff and gfn1-xtb. Documentation is available on the [xtb](https://xtb-docs.readthedocs.io/en/latest/) website, and the source code for xtb is available on [GitHub](https://github.com/grimme-lab/xtb).
+XTB is a semiempirical quantum chemistry software package based on the extended tight-binding (xTB) methods. It is designed to provide efficient and accurate approximate quantum mechanical calculations for molecular systems (Bannwarth2021). One of the main advantages of using it for PDBcharges is its high configurability, offering several levels of theory, including GFN-FF and GFN1-xTB. Documentation is available on the [XTB](https://xtb-docs.readthedocs.io/en/latest/) website, and the source code for xtb is available on [GitHub](https://github.com/grimme-lab/xtb).
 
 **Open Babel**
 
