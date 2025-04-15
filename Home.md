@@ -132,7 +132,7 @@ ATOM      5  O   MET     1     -22.699 -18.157  -4.963 -0.6850 1.4000
 ### Libraries
 **RDKit**
 
-The RDKit is a collection of cheminformatics and machine-learning software. One of the advantages of using RDKit for the PDBcharges tool is its extensive range of functions specifically designed for working with small molecules, such as ligands, as well as chemical bonds. However, its functionality for handling PDB files is limited, and it does not support mmCIF files. Documentation is available on the [RDKit](https://www.rdkit.org/docs/index.html) page and on [GitHub](https://github.com/rdkit/rdkit/tree/master/Docs).
+The RDKit is a collection of cheminformatics and machine-learning software. One of the advantages of using RDKit for the PDBcharges tool is its extensive range of functions specifically designed for working with small molecules, such as ligands, as well as chemical bonds. However, its functionality for handling PDB files is limited, and it does not support mmCIF files. Documentation is available on the [RDKit](https://www.rdkit.org/docs/index.html) website and on [GitHub](https://github.com/rdkit/rdkit/tree/master/Docs).
 
 **Biopython**
 
@@ -144,19 +144,19 @@ Gemmi is an open-source library that includes a [set of programs](https://gemmi.
 
 **Hydride**
 
-Hydride is an easy-to-use program and library built on top of the Biotite library It adds missing hydrogen atoms to molecular models based on known bond lengths and angles. Since it does not require force-field parameters for the specific molecule(s), it can be used for adding hydrogen atoms to almost any organic molecule - from small ligands to large protein complexes. This flexibility is one reason it's used by PDBcharges (Kunzmann2022). However, accurate formal charges must be provided, as Hydride cannot calculate them automatically. Documentation is available on the [Hydride](https://hydride.biotite-python.org/) website, and the source code is available on [GitHub](https://github.com/biotite-dev/hydride). 
+Hydride is an easy-to-use program and library built on top of the Biotite library. It adds missing hydrogen atoms to molecular models based on known bond lengths and angles. It does not require force-field parameters for the specific molecules, it can be used for adding hydrogen atoms to almost any organic molecule - from small ligands to large protein complexes. This flexibility is one reason it's used by PDBcharges (Kunzmann2022). However, formal charges must be provided, as Hydride cannot be calculated for hetero-residue. Documentation is available on the [Hydride](https://hydride.biotite-python.org/) website, and the source code is available on [GitHub](https://github.com/biotite-dev/hydride). 
 
 **PDBFixer**
 
-PDBFixer is an easy-to-use application for fixing problems in Protein Data Bank files in preparation for simulating them. PDBFixer is built on top of the OpenMM library (Eastman2017). The main benefit is that PDBFixer primarily focuses on eliminating common errors in protein structures that could interfere with the accurate calculation of partial atomic charges. More information about the application is available on [GitHub](https://github.com/openmm/pdbfixer) and in [the manual](https://htmlpreview.github.io/?https://github.com/openmm/pdbfixer/blob/master/Manual.html). 
+PDBFixer is an easy-to-use application for fixing problems in Protein Data Bank files in preparation for simulating them. PDBFixer is built on top of the OpenMM library (Eastman2017). The main benefit is that PDBFixer primarily focuses on eliminating common errors in protein structures that could lower the accuracy of the calculation of partial atomic charges. More information about the application is available on [GitHub](https://github.com/openmm/pdbfixer) and in [the manual](https://htmlpreview.github.io/?https://github.com/openmm/pdbfixer/blob/master/Manual.html). 
 
 **Dimorphite-DL**
 
-Dimorphite-DL is a fast, accurate, accessible, and modular open-source program designed to enumerate small molecules' ionisation states. It adds hydrogen atoms to molecular representations as appropriate for a user-specified pH range (Ropp2019). The primary advantage of this tool is its ability to assign formal charges to molecules universally. However, it is limited to only accepting input in SMILES format. More information about the application is available on [GitHub](https://github.com/durrantlab/dimorphite_dl) and the [Dimorphite-DL](https://durrantlab.pitt.edu/dimorphite-dl/) website.
+Dimorphite-DL is a fast, accurate, accessible, and modular open-source program designed to enumerate ionisation states of small molecules. It adds hydrogen atoms to molecular representations as appropriate for a user-specified pH range (Ropp2019). The primary advantage of this tool is its ability to assign formal charges to molecules universally. However, it is limited to only accepting input in SMILES format. More information about the application is available on [GitHub](https://github.com/durrantlab/dimorphite_dl) and the [Dimorphite-DL](https://durrantlab.pitt.edu/dimorphite-dl/) website.
 
 **MoleculeKit**
 
-Moleculekit is a library that offers object-oriented classes and methods for manipulating biomolecular structures (Doerr2016). It is built on top of pdb2pqr/PROPKA and has two significant advantages that led to its selection for the PDBcharges tool: it correctly adds hydrogens to proteins and accounts for ligands when calculating protonation states. The downside is that it can't add hydrogens to ligands. Documentation is available on the [Moleculekit](https://software.acellera.com/moleculekit/index.html) website, and the source code for Moleculekit is available on [GitHub](https://github.com/Acellera/moleculekit).
+Moleculekit is a library that offers object-oriented classes and methods for manipulating biomolecular structures (Doerr2016). It is built on top of pdb2pqr/PROPKA and has two significant advantages that led to its selection for the PDBcharges tool: it correctly adds hydrogens to proteins and accounts ligands when calculating protonation states. The downside is that it can't add hydrogens to ligands, so ligands must be protonated before by Hydride. Documentation is available on the [Moleculekit](https://software.acellera.com/moleculekit/index.html) website, and the source code for Moleculekit is available on [GitHub](https://github.com/Acellera/moleculekit).
 
 <hr style="border: 0.5px solid;">
 
