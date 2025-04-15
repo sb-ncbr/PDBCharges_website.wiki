@@ -167,7 +167,7 @@ XTB is a semiempirical quantum chemistry software package based on the extended 
 
 **Open Babel**
 
-Open Babel is an open, collaborative project allowing search, convert, analyze, or store data from molecular modelling, chemistry, solid-state materials, biochemistry, or related areas (O'Boyle2011). Its support for a large number of chemo bioinformatics formats is a great advantage for the PDBcharges tool. More information about the tool is available on the [Open Babel](https://openbabel.org/) website, and the source code for xtb is available on [GitHub](https://github.com/openbabel/openbabel).
+Open Babel is an open, collaborative project allowing search, convert, analyze, or store data from molecular modelling, chemistry, solid-state materials, biochemistry, or related areas (O'Boyle2011). Its support of a large number of chemo/bioinformatics formats is a great advantage for the PDBcharges tool. More information about the tool is available on the [Open Babel](https://openbabel.org/) website, and the source code for xtb is available on [GitHub](https://github.com/openbabel/openbabel).
 	
 ***
 
