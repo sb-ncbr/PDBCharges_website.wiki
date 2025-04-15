@@ -135,11 +135,11 @@ The RDKit is a collection of cheminformatics and machine-learning software. One 
 
 ### Biopython
 
-Biopython is a set of freely available tools for biological computation (Cock2009). One of the advantages of using Biopython for the PDBcharges tool is its extensive range of functions for working with biomolecules. On the other hand, it does not support the analysis of chemical bonds. Documentation is available on the [Biopython](https://biopython.org/wiki/Category%3AWiki_Documentation) website, and the source code is available on [GitHub](https://github.com/biopython/biopython).
+Biopython is a set of freely available tools for bioinformatical computation (Cock2009). The main benefit of using Biopython for the PDBcharges tool is its extensive range of functions for working with biomolecules. On the other hand, it does not support the analysis of chemical bonds. Documentation is available on the [Biopython](https://biopython.org/wiki/Category%3AWiki_Documentation) website, and the source code is available on [GitHub](https://github.com/biopython/biopython).
 
 ### GEMMI
 
-Gemmi is an open-source library that includes a [set of programs](https://gemmi.readthedocs.io/en/latest/program.html#program), programs primarily designed for structural biology, specifically in macromolecular crystallography. Gemmi is a joint project of Global Phasing Ltd and CCP4 (Wojdyr2022). The advantage of using it for the tool is its advanced functionality for writing and editing mmCIF files. Documentation is available on the [GEMMI ](https://gemmi.readthedocs.io/en/latest/)website, and the source code is available on [GitHub](https://github.com/project-gemmi/gemmi).
+Gemmi is an open-source library that includes a [set of programs](https://gemmi.readthedocs.io/en/latest/program.html#program) primarily designed for structural biology, specifically in macromolecular crystallography. Gemmi is a joint project of Global Phasing Ltd and CCP4 (Wojdyr2022). The advantage of using it for the tool is its advanced functionality for writing and editing mmCIF files. Documentation is available on the [GEMMI ](https://gemmi.readthedocs.io/en/latest/)website, and the source code is available on [GitHub](https://github.com/project-gemmi/gemmi).
 
 ### Hydride
 
