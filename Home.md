@@ -182,15 +182,15 @@ GFN1-xTB is a semiempirical quantum mechanical method classified as an extended 
 
 **Cover**
 
-The EEM Cover approach builds on the principles of EEM Cutoff to split the EEM matrix into smaller matrices. However, EEM Cover generates fragments only for a subset of atoms in the molecule. The procedure selects fragment-generating atoms so that: (i) no two such atoms are connected to each other, and (ii) each atom in the molecule has at least one neighbor (within two bonds) which was selected. This procedure ensures that each atom in the molecule will eventually contribute to at least one fragment, and thus the entire volume of the molecule is covered (Raček2020). 
+The Cover approach builds on the principles of Cutoff to split the matrix into smaller matrices. However, EEM Cover generates fragments only for a subset of atoms in the molecule. The procedure selects fragment-generating atoms so that: (i) no two such atoms are connected to each other, and (ii) each atom in the molecule has at least one neighbor (within two bonds) which was selected (Raček2020). 
 
 ***
 
 ### Dictionary
 
-**CCD**
+**Chemical Component Dictionary**
 
-The Chemical Component Dictionary (CCD) is an external reference file describing all residue and small molecule components found in PDB entries. This dictionary includes comprehensive chemical information for standard and modified amino acids and nucleotides, as well as small molecule ligands and solvent molecules (Berman2003). The significant advantage is that it includes a pattern for all ligands in PDB, but it is important to note that it also contains several errors. More information about the dictionary is available on the [PDB/CCD](https://www.wwpdb.org/data/ccd) website.
+The Chemical Component Dictionary (CCD) is an external reference file describing all residue and small molecule components found in PDB entries. This dictionary includes comprehensive chemical information for standard and modified amino acids and nucleotides, as well as small molecule ligands and solvent molecules (Berman2003). The significant advantage is that it includes a pattern for all ligands in PDB, but it is important to note that formal charges are not always assigned correctly. More information about the dictionary is available on the [PDB/CCD](https://www.wwpdb.org/data/ccd) website.
 
 
 ## Charge calculation workflow
