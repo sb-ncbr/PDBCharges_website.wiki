@@ -19,7 +19,7 @@ The PDB ID of the protein can be obtained directly from PDB. Here, you can searc
 
 By clicking on the _Get charges_ button, the user is redirected to the results page for that protein. 
 
-The Main page also offers three use cases – proteins, which partial atomic charges provide interesting information for the research community.
+The Main page also offers [three use cases](https://github.com/sb-ncbr/PDBCharges_website/wiki#examples) – proteins, which partial atomic charges provide interesting information for the research community.
 
 
 # Calculation results page
