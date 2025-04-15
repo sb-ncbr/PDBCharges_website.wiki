@@ -158,6 +158,8 @@ Dimorphite-DL is a fast, accurate, accessible, and modular open-source program d
 
 Moleculekit is a library that offers object-oriented classes and methods for manipulating biomolecular structures (Doerr2016). It is built on top of pdb2pqr/PROPKA and has two significant advantages that led to its selection for the PDBcharges tool: it correctly adds hydrogens to proteins and accounts for ligands when calculating protonation states. The downside is that it can't add hydrogens to ligands. Documentation is available on the [Moleculekit](https://software.acellera.com/moleculekit/index.html) website, and the source code for Moleculekit is available on [GitHub](https://github.com/Acellera/moleculekit).
 
+***
+
 ### Standalone software
 **xtb**
 
@@ -167,6 +169,7 @@ Xtb is a semiempirical quantum chemistry software package based on the extended 
 
 Open Babel is an open, collaborative project allowing search, convert, analyze, or store data from molecular modelling, chemistry, solid-state materials, biochemistry, or related areas (O'Boyle2011). Its support for a large number of chemo bioinformatics formats is a great advantage for the PDBcharges tool. More information about the tool is available on the [Open Babel](https://openbabel.org/) website, and the source code for xtb is available on [GitHub](https://github.com/openbabel/openbabel).
 	
+***
 
 ### Methods
 **GFN-FF**
@@ -180,6 +183,8 @@ GFN1-xTB is a semiempirical quantum mechanical method classified as an extended 
 **Cover**
 
 The EEM Cover approach builds on the principles of EEM Cutoff to split the EEM matrix into smaller matrices. However, EEM Cover generates fragments only for a subset of atoms in the molecule. The procedure selects fragment-generating atoms so that: (i) no two such atoms are connected to each other, and (ii) each atom in the molecule has at least one neighbor (within two bonds) which was selected. This procedure ensures that each atom in the molecule will eventually contribute to at least one fragment, and thus the entire volume of the molecule is covered (Raček2020). 
+
+***
 
 ### Dictionary
 
