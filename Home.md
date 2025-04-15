@@ -182,7 +182,7 @@ GFN1-xTB is a semiempirical quantum mechanical method classified as an extended 
 
 **Cover**
 
-The Cover approach builds on the principles of Cutoff to split the matrix into smaller matrices. However, EEM Cover generates fragments only for a subset of atoms in the molecule. The procedure selects fragment-generating atoms so that: (i) no two such atoms are connected to each other, and (ii) each atom in the molecule has at least one neighbor (within two bonds) which was selected (Raček2020). 
+Cover is a divide-and-conquer complexity reduction algorithm for calculating partial atomic charges (Raček2020). The time required for these calculations increases polynomially with the number of atoms in a molecule. Therefore, computing the partial atomic charges for large structures, such as proteins, can be unfeasible due to computational complexity. The cover approach reduces computational time by dividing the molecule into smaller, overlapping substructures of approximately equal size. Partial atomic charges are then calculated separately for each of these smaller parts. The cover approach replaces an extensive computation with multiple shorter ones with approximately constant computation time. It means that the polynomial relationship between computation time and the number of atoms is transformed into a linear relationship. For these benefits, we employed the Cover approach in our PDBCharges workflow. 
 
 ***
 
