@@ -144,7 +144,7 @@ Gemmi is an open-source library that includes a [set of programs](https://gemmi.
 
 **Hydride**
 
-Hydride is an easy-to-use program and library built on top of the Biotite library. It adds missing hydrogen atoms to molecular models based on known bond lengths and angles. It does not require force-field parameters for the specific molecules, it can be used for adding hydrogen atoms to almost any organic molecule - from small ligands to large protein complexes (Kunzmann2022). This flexibility is one reason it's used by PDBcharges. However, formal charges must be provided, as Hydride cannot calculate them correctly. Documentation is available on the [Hydride](https://hydride.biotite-python.org/) website, and the source code is available on [GitHub](https://github.com/biotite-dev/hydride). 
+Hydride is an easy-to-use program and library built on top of the Biotite library. It adds missing hydrogen atoms to molecular models based on known bond lengths and angles. It does not require force-field parameters for the specific molecules, it can be used for adding hydrogen atoms to almost any organic molecule - from small ligands to large protein complexes (Kunzmann2022). This flexibility is one reason it's used by PDBcharges. However, for accurate assignment of hydrogens, formal charges must be provided, as Hydride cannot calculate them correctly. Documentation is available on the [Hydride](https://hydride.biotite-python.org/) website, and the source code is available on [GitHub](https://github.com/biotite-dev/hydride). 
 
 **PDBFixer**
 
