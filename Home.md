@@ -163,7 +163,7 @@ Moleculekit is a library that offers object-oriented classes and methods for man
 ### Standalone software
 **XTB**
 
-XTB is a semiempirical quantum chemistry software package based on the extended tight-binding (xTB) methods. It is designed to provide efficient and accurate approximate quantum mechanical calculations for molecular systems (Bannwarth2021). One of the main advantages of using it for PDBcharges is its high configurability, offering several levels of theory, including GFN-FF and GFN1-xTB. Documentation is available on the [XTB](https://xtb-docs.readthedocs.io/en/latest/) website, and the source code for xtb is available on [GitHub](https://github.com/grimme-lab/xtb).
+XTB is a semiempirical quantum chemistry software package based on the extended tight-binding (xTB) methods. It is designed to provide efficient and accurate approximate quantum mechanical calculations for molecular systems (Bannwarth2021). One of the main advantages of using it for PDBcharges is its high configurability, offering several levels of theory, including GFN-FF and GFN1-xTB, which were used in the workflow for PDBcharges. Documentation is available on the [XTB](https://xtb-docs.readthedocs.io/en/latest/) website, and the source code for xtb is available on [GitHub](https://github.com/grimme-lab/xtb).
 
 **Open Babel**
 
@@ -174,7 +174,7 @@ Open Babel is an open, collaborative project allowing search, convert, analyze, 
 ### Methods
 **GFN-FF**
 
-GFN-FF is a completely automated partially polarizable generic force field for the accurate description of structures and dynamics of large molecules across the periodic table. It combines the speed of classical force fields with quantum mechanical accuracy (Spicher2020). We have several advantages why we chose it for PDBcharges and that is because it is accurate, physically based, versatile and derived from QM.
+GFN-FF is a completely automated partially polarizable generic physics-based force-field for the accurate description of structures and dynamics of large molecules across the periodic table. It combines the speed of classical force fields with quantum mechanical accuracy (Spicher2020). We have several advantages why we chose it for PDBcharges and that is because it is accurate, physically based, fast, versatile and derived from QM.
 
 **GFN1-xTB**
 
