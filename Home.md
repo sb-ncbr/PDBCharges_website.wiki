@@ -129,54 +129,55 @@ ATOM      5  O   MET     1     -22.699 -18.157  -4.963 -0.6850 1.4000
 # Charge calculation 
 ## Description of used libraries and algorithmic approaches
 
-**RDKit**
+### RDKit
 
-The RDKit is a collection of cheminformatics and machine-learning software. One of the advantages of using RDKit for the PDBcharges tool is its extensive range of functions specifically designed for working with small molecules, such as ligands, as well as chemical bonds. However, its functionality for handling PDB files is limited, and it does not support mmCIF files. Documentation is available on the [RDKit](https://www.rdkit.org/docs/index.html) page and on [GitHub](https://github.com/rdkit/rdkit/tree/master/Docs).
+The RDKit is a collection of cheminformatics and machine-learning software (RDKit). One of the advantages of using RDKit for the PDBcharges tool is its extensive range of functions specifically designed for working with small molecules, such as ligands, as well as chemical bonds. However, its functionality for handling PDB files is limited, and it does not support mmCIF files. Documentation is available on the [RDKit](https://www.rdkit.org/docs/index.html) page and on [GitHub](https://github.com/rdkit/rdkit/tree/master/Docs).
 
-**Biopython**
+### Biopython
 
-Biopython is a set of freely available tools for biological computation [1]. One of the advantages of using Biopython for the PDBcharges tool is its extensive range of functions for working with biomolecules. On the other hand, it does not support the analysis of chemical bonds. Documentation is available on the[ Biopython](https://biopython.org/wiki/Category%3AWiki_Documentation) website, and the source code is available on[ GitHub](https://github.com/biopython/biopython).
+Biopython is a set of freely available tools for biological computation (Cock2009). One of the advantages of using Biopython for the PDBcharges tool is its extensive range of functions for working with biomolecules. On the other hand, it does not support the analysis of chemical bonds. Documentation is available on the[ Biopython](https://biopython.org/wiki/Category%3AWiki_Documentation) website, and the source code is available on[ GitHub](https://github.com/biopython/biopython).
 
-**GEMMI**
+### GEMMI
 
-Gemmi is an open-source library that includes a [set of programs](https://gemmi.readthedocs.io/en/latest/program.html#program), programs primarily designed for structural biology, specifically in macromolecular crystallography. Gemmi is a joint project of[ Global Phasing Ltd](https://www.globalphasing.com/) and[ CCP4](http://www.ccp4.ac.uk/) [2]. The advantage of using it for the tool is its advanced functionality for writing and editing mmCIF files. Documentation is available on the [GEMMI ](https://gemmi.readthedocs.io/en/latest/)website, and the source code is available on[ GitHub](https://github.com/project-gemmi/gemmi).
+Gemmi is an open-source library that includes a [set of programs](https://gemmi.readthedocs.io/en/latest/program.html#program), programs primarily designed for structural biology, specifically in macromolecular crystallography. Gemmi is a joint project of[ Global Phasing Ltd](https://www.globalphasing.com/) and[ CCP4](http://www.ccp4.ac.uk/) (Wojdyr2022). The advantage of using it for the tool is its advanced functionality for writing and editing mmCIF files. Documentation is available on the [GEMMI ](https://gemmi.readthedocs.io/en/latest/)website, and the source code is available on[ GitHub](https://github.com/project-gemmi/gemmi).
 
-**Hydride**
+### Hydride
 
-Hydride is an easy-to-use program and library built on top of the Biotite library It adds missing hydrogen atoms to molecular models based on known bond lengths and angles. Since it does not require force-field parameters for the specific molecule(s), it can be used for adding hydrogen atoms to almost any organic molecule - from small ligands to large protein complexes.  This flexibility is one reason it's used by PDBcharges [3]. However, accurate formal charges must be provided, as Hydride cannot calculate them automatically. Documentation is available on the [Hydride](https://hydride.biotite-python.org/) website, and the source code is available on[ GitHub](https://github.com/biotite-dev/hydride). 
+Hydride is an easy-to-use program and library built on top of the Biotite library It adds missing hydrogen atoms to molecular models based on known bond lengths and angles. Since it does not require force-field parameters for the specific molecule(s), it can be used for adding hydrogen atoms to almost any organic molecule - from small ligands to large protein complexes.  This flexibility is one reason it's used by PDBcharges (Kunzmann2022). However, accurate formal charges must be provided, as Hydride cannot calculate them automatically. Documentation is available on the [Hydride](https://hydride.biotite-python.org/) website, and the source code is available on[ GitHub](https://github.com/biotite-dev/hydride). 
 
-**PDBFixer**
+### PDBFixer
 
-PDBFixer is an easy-to-use application for fixing problems in Protein Data Bank files in preparation for simulating them. PDBFixer is built on top of the OpenMM library. The main benefit is that PDBFixer primarily focuses on eliminating common errors in protein structures that could interfere with the accurate calculation of partial atomic charges. More information about the application is available on[ GitHub](https://github.com/openmm/pdbfixer) and in[ the manual](https://htmlpreview.github.io/?https://github.com/openmm/pdbfixer/blob/master/Manual.html). 
+PDBFixer is an easy-to-use application for fixing problems in Protein Data Bank files in preparation for simulating them. PDBFixer is built on top of the OpenMM library (). The main benefit is that PDBFixer primarily focuses on eliminating common errors in protein structures that could interfere with the accurate calculation of partial atomic charges. More information about the application is available on[ GitHub](https://github.com/openmm/pdbfixer) and in[ the manual](https://htmlpreview.github.io/?https://github.com/openmm/pdbfixer/blob/master/Manual.html). 
 
-**Dimorphite-DL**
+### Dimorphite-DL
 
 Dimorphite-DL is a fast, accurate, accessible, and modular open-source program designed to enumerate small molecules' ionisation states. It adds hydrogen atoms to molecular representations as appropriate for a user-specified pH range [4]. The primary advantage of this tool is its ability to assign formal charges to molecules universally. However, it is limited to only accepting input in SMILES format. More information about the application is available on[ GitHub](https://github.com/durrantlab/dimorphite_dl) and the[ Dimorphite-DL](https://durrantlab.pitt.edu/dimorphite-dl/) website.
 
-**MoleculeKit**
+### MoleculeKit
 
 Moleculekit is a library that offers object-oriented classes and methods for manipulating biomolecular structures [5]. It is built on top of pdb2pqr/PROPKA and has two significant advantages that led to its selection for the PDBcharges tool: it correctly adds hydrogens to proteins and accounts for ligands when calculating protonation states. The downside is that it can't add hydrogens to ligands. Documentation is available on the[ Moleculekit](https://software.acellera.com/moleculekit/index.html) website, and the source code for Moleculekit is available on[ GitHub](https://github.com/Acellera/moleculekit).
 
-**xtb**
+### xtb
 
 Xtb is a semiempirical quantum chemistry software package based on the extended tight-binding (xTB) method. It is designed to provide efficient and accurate approximate quantum mechanical calculations for molecular systems. One of the main advantages of using it for PDBcharges is its high configurability, offering several levels of theory, including gfn-ff and gfn1-xtb. Documentation is available on the[ xtb](https://xtb-docs.readthedocs.io/en/latest/) website, and the source code for xtb is available on [GitHub](https://github.com/grimme-lab/xtb).
 
-**Open Babel**
+### Open Babel
 
 Open Babel is an open, collaborative project allowing search, convert, analyze, or store data from molecular modelling, chemistry, solid-state materials, biochemistry, or related areas. Its support for a large number of chemo bioinformatics formats is a great advantage for the PDBcharges tool. More information about the tool is available on the [Open Babel ](https://openbabel.org/)website, and the source code for xtb is available on [GitHub](https://github.com/openbabel/openbabel).
 	
-**CCD**
+### CCD
 
 The Chemical Component Dictionary (CCD) is an external reference file describing all residue and small molecule components found in PDB entries. This dictionary includes comprehensive chemical information for standard and modified amino acids and nucleotides, as well as small molecule ligands and solvent molecules. The significant advantage is that it includes a pattern for all ligands in PDB, but it is important to note that it also contains several errors. More information about the dictionary is available on the[ PDB/CCD](https://www.wwpdb.org/data/ccd) website.
 
-**GFN-FF**
+### GFN-FF
 
 GFN-FF is a completely automated partially polarizable generic force field for the accurate description of structures and dynamics of large molecules across the periodic table. It combines the speed of classical force fields with quantum mechanical accuracy. We have several advantages why we chose it for PDBcharges and that is because it is accurate, physically based, versatile and derived from QM. More information is available on the [xtb/GFN-FF](https://xtb-docs.readthedocs.io/en/latest/gfnff.html) website.
 
-**GFN1-xTB**
+### GFN1-xTB
+
 GFN1-xTB is a semiempirical quantum mechanical method classified as an extended tight-binding model. It is designed to efficiently and accurately predict molecular and periodic system properties, including geometries, vibrational frequencies, and non-covalent interactions, covering most periodic table elements up to radon (Z = 86). We chose GFN1-xTB for PDBcharges because it is a fast and versatile semiempirical quantum mechanics method.
 
-**Cover**
+### Cover
 
 ## Charge calculation workflow
 
@@ -197,6 +198,8 @@ The computing part has its own [repository](https://github.com/sb-ncbr/PDBCharge
 # Examples
 
 ## Example I: Phospholipase inhibited by ibuprofen
+![usecase1](https://github.com/user-attachments/assets/14133c6f-a4d9-4dd6-8de7-cca98e177cd0)
+
 
 Phospholipase A2 (PLA2) is a water-soluble enzyme responsible for the hydrolysis of the sn-2 ester bond of the phospholipid substrate (Six2000). PLA2 can be sourced from plants, mammals, snakes, and bee venoms. Depending on their cellular location, these enzymes are classified into three categories: cytosolic (cPLA2), calcium-independent (iPLA2), and secretory (sPLA2) (Schaloske2006). 
 
@@ -207,6 +210,8 @@ In studies, snake venom PLA2 has been shown to induce various pharmacological an
 The carboxyl group of ibuprofen interacts, creating an electrostatic bond to lysin (LYS 60) in phospholipase A2 and inhibiting its function. Based on this knowledge, we can develop therapeutics that can reduce the inflammatory reactions associated with snakebites.
 
 ## Example II: Carbohydrate-binding lectin
+![usecase2](https://github.com/user-attachments/assets/c23ac731-52f0-4bbd-be6a-12598128e04e)
+
 
 _Pseudomonas aeruginosa_ is a gram-negative bacterium and an opportunistic pathogen that can infect almost every human tissue, especially when the immune system is compromised. It is commonly found in immunocompromised patients and is frequently associated with nosocomial infections. The bacteria colonise patients suffering from a number of chronic lung diseases, particularly those under assisted ventilation. Their infections are frequently fatal for cystic fibrosis patients (Mitchell2005, Mitchell2002). 
 
@@ -215,6 +220,8 @@ Carbohydrates play a significant role in infections since they are a target for 
 Typically, interactions between proteins and carbohydrates involve a combination of hydrogen bonds and hydrophobic contacts. However, PA-IIL stands out because it primarily interacts with fucose through coordination with calcium ions and hydrogen bonds (Adam2007). PA-IIL exhibits a high affinity for L-fucose. In the PA-IIL/fucose complex, the fucose residue locks onto a pair of calcium ions with three hydroxyl groups (chain C: FUC 1118) participating in coordinating these cations. This interaction results in a stable complex through extensive charge delocalisation. Unlike most protein-carbohydrate interactions, PA-IIL relies on ionic and coordination bonds with minimal hydrophobic bonds, presenting the structural role of calcium ions in stabilising the binding site. Consequently stabilisinging molecules involved in the pathogen-specific recognition of modified host cell components is of therapeutic value (Mitchell2002, Adam2007). Understanding and rationalising the structural and thermodynamic basis of interaction between lectins from pathogens and carbohydrates opens the door to designing high-affinity inhibitors. Furthermore, a detailed analysis of these interactions and insights into crucial amino acids responsible for affinity and specificity can lead to targeted protein engineering of carbohydrate-binding proteins, allowing for fine-tuning of their properties for applications in biotechnology, pharmacology, and bioanalysis (Adam2007).
 
 ## Example III: Potassium channel
+![usecase3](https://github.com/user-attachments/assets/6213fd52-941f-4dbb-83d1-0e1c7ecfde42)
+
 
 Potassium channels are found in nearly all living cells. They facilitate the movement of potassium ions across cell membranes and play a crucial role in various cellular functions, including neuronal firing, muscle contraction, volume regulation, and hormone secretion. The kidneys are particularly important for potassium (K+) secretion, maintaining K+ homeostasis (Reyes1998). 
 
@@ -243,6 +250,15 @@ The transmembrane regions of TASK2 are characterised by their non-polar nature a
 If you encounter an error or have an idea for an improvement, please send a report to Ondrej Schindler ([ondrej.schindler@mail.muni.cz](mailto:ondrej.schindler@mail.muni.cz)) or open a [GitHub issue](https://github.com/sb-ncbr/PDBCharges_website/issues). Thank you!
 
 ## References
+
+* (RDKit) RDKit: Open-source cheminformatics. https://www.rdkit.org
+* (Cock2009) Cock, P.J.A. et al. Biopython: freely available Python tools for computational molecular biology and bioinformatics. Bioinformatics 2009 Jun 1; 25(11) 1422-3[ https://doi.org/10.1093/bioinformatics/btp163](https://doi.org/10.1093/bioinformatics/btp163) pmid:19304878
+* (Wojdyr2022) Wojdyr, M.. GEMMI: A library for structural biology. Journal of Open Source Software, 7(73), 4200, https://doi.org/10.21105/joss.04200 
+* (Kunzmann2022) Kunzmann, P. Anter, J. M. & Hamacher, K. Algorithms Mol. Biol. 2022;17:7. https://doi.org/10.1186/s13015-022-00215-x
+* (Ropp2019) Ropp PJ, Kaminsky JC, Yablonski S, Durrant JD. Dimorphite-DL: An open-source program for enumerating the ionization states of drug-like small molecules. J Cheminform 2019;11:14. doi:10.1186/s13321-019-0336-9
+* (Doerr2016) Doerr S., Matthew J. Harvey, Frank Noé, and Gianni De Fabritiis. HTMD: High-throughput molecular dynamics for molecular discovery. Journal of * Chemical Theory and Computation, 2016, 12 (4), pp 1845–1852.[ doi:10.1021/acs.jctc.6b00049](http://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00049)
+* Eastman P, Swails J, Chodera JD, McGibbon RT, Zhao Y, Beauchamp KA, Wang LP, Simmonett AC, Harrigan MP, Stern CD, Wiewiora RP, Brooks BR, Pande VS. OpenMM 7: Rapid development of high performance algorithms for molecular dynamics. PLoS Comput Biol. 2017 Jul 26;13(7):e1005659. doi: 10.1371/journal.pcbi.1005659. PMID: 28746339; PMCID: PMC5549999.
+
 * (Six2000) Six DA, Dennis EA. The expanding superfamily of phospholipase A(2) enzymes: classification and characterization. Biochim Biophys Acta. 2000;1488(1-2):1-19. doi:10.1016/s1388-1981(00)00105-0
 * (Schaloske2006) Schaloske RH, Dennis EA. The phospholipase A2 superfamily and its group numbering system. Biochim Biophys Acta. 2006;1761(11):1246-1259. doi:10.1016/j.bbalip.2006.07.011
 * (Gowda1994) Gowda TV, Middlebrook JL. Monoclonal antibodies to VRV-PL-VIIIa, a basic multitoxic phospholipase A2 from Vipera russelli venom. Toxicon. 1994;32(8):955-964. doi:10.1016/0041-0101(94)90374-3
