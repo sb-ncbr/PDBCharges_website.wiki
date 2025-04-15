@@ -263,15 +263,15 @@ If you encounter an error or have an idea for an improvement, please send a repo
 
 ## References
 
-* (Cock2009) Cock, P.J.A. et al. Biopython: freely available Python tools for computational molecular biology and bioinformatics. Bioinformatics 2009 Jun 1; 25(11) 1422-3[ https://doi.org/10.1093/bioinformatics/btp163](https://doi.org/10.1093/bioinformatics/btp163) pmid:19304878
-* (Wojdyr2022) Wojdyr, M.. GEMMI: A library for structural biology. Journal of Open Source Software, 7(73), 4200, https://doi.org/10.21105/joss.04200 
-* (Kunzmann2022) Kunzmann, P. Anter, J. M. & Hamacher, K. Algorithms Mol. Biol. 2022;17:7. https://doi.org/10.1186/s13015-022-00215-x
+* (Cock2009) Cock, P.J.A. et al. Biopython: freely available Python tools for computational molecular biology and bioinformatics. Bioinformatics 2009 Jun 1; 25(11) 1422-3. 10.1093/bioinformatics/btp163 pmid:19304878
+* (Wojdyr2022) Wojdyr, M.. GEMMI: A library for structural biology. Journal of Open Source Software, 7(73), 4200, 10.21105/joss.04200 
+* (Kunzmann2022) Kunzmann, P. Anter, J. M. & Hamacher, K. Algorithms Mol. Biol. 2022;17:7. 10.1186/s13015-022-00215-x
 * (Ropp2019) Ropp PJ, Kaminsky JC, Yablonski S, Durrant JD. Dimorphite-DL: An open-source program for enumerating the ionization states of drug-like small molecules. J Cheminform 2019;11:14. doi:10.1186/s13321-019-0336-9
-* (Doerr2016) Doerr S., Matthew J. Harvey, Frank Noé, and Gianni De Fabritiis. HTMD: High-throughput molecular dynamics for molecular discovery. Journal of Chemical Theory and Computation, 2016, 12 (4), pp 1845–1852.[ doi:10.1021/acs.jctc.6b00049](http://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00049)
+* (Doerr2016) Doerr S., Matthew J. Harvey, Frank Noé, and Gianni De Fabritiis. HTMD: High-throughput molecular dynamics for molecular discovery. Journal of Chemical Theory and Computation, 2016, 12 (4), pp 1845–1852. doi:10.1021/acs.jctc.6b00049
 * (Eastman2017) Eastman P, Swails J, Chodera JD, McGibbon RT, Zhao Y, Beauchamp KA, Wang LP, Simmonett AC, Harrigan MP, Stern CD, Wiewiora RP, Brooks BR, Pande VS. OpenMM 7: Rapid development of high performance algorithms for molecular dynamics. PLoS Comput Biol. 2017 Jul 26;13(7):e1005659. doi: 10.1371/journal.pcbi.1005659. PMID: 28746339; PMCID: PMC5549999
 * (Spicher2020) Spicher S, Grimme S. Robust Atomistic Modeling of Materials, Organometallic, and Biochemical Systems. Angew Chem Int Ed Engl. 2020 Sep 1;59(36):15665-15673. doi: 10.1002/anie.202004239. Epub 2020 May 18. PMID: 32343883; PMCID: PMC7267649
 * (Grimme2017) Grimme S, Bannwarth C, Shushkov P. A Robust and Accurate Tight-Binding Quantum Chemical Method for Structures, Vibrational Frequencies, and Noncovalent Interactions of Large Molecular Systems Parametrized for All spd-Block Elements (Z = 1-86). J Chem Theory Comput. 2017;13(5):1989-2009. doi:10.1021/acs.jctc.7b00118
-*  (Bannwarth2021) Bannwarth C, Caldeweyher E, Ehlert S, et al. Extended tight-binding quantum chemistry methods. WIREs Comput Mol Sci. 2021; 11:e1493. https://doi.org/10.1002/wcms.1493
+*  (Bannwarth2021) Bannwarth C, Caldeweyher E, Ehlert S, et al. Extended tight-binding quantum chemistry methods. WIREs Comput Mol Sci. 2021; 11:e1493. doi.org/10.1002/wcms.1493
 * (O'Boyle2011) O'Boyle NM, Banck M, James CA, Morley C, Vandermeersch T, Hutchison GR. Open Babel: An open chemical toolbox. J Cheminform. 2011 Oct 7;3:33. doi: 10.1186/1758-2946-3-33. PMID: 21982300; PMCID: PMC3198950
 * (Berman2003) Berman H, Henrick K, Nakamura H. Announcing the worldwide Protein Data Bank. Nat Struct Biol. 2003;10(12):980. doi:10.1038/nsb1203-980
 * (Raček2020) Raček T, Schindler O, Toušek D, Horský V, Berka K, Koča J, Svobodová R. Atomic Charge Calculator II: web-based tool for the calculation of partial atomic charges. Nucleic Acids Res. 2020 Jul 2;48(W1):W591-W596. doi: 10.1093/nar/gkaa367. PMID: 32402071; PMCID: PMC7319571
