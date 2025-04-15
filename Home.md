@@ -156,7 +156,7 @@ Dimorphite-DL is a fast, accurate, accessible, and modular open-source program d
 
 **MoleculeKit**
 
-Moleculekit is a library that offers object-oriented classes and methods for manipulating biomolecular structures (Doerr2016). It is built on top of pdb2pqr/PROPKA and has two significant advantages that led to its selection for the PDBcharges tool: it correctly adds hydrogens to proteins and accounts ligands when calculating protonation states. The downside is that it can't add hydrogens to ligands, so ligands must be protonated before by Hydride. Documentation is available on the [Moleculekit](https://software.acellera.com/moleculekit/index.html) website, and the source code for Moleculekit is available on [GitHub](https://github.com/Acellera/moleculekit).
+Moleculekit is a library that offers object-oriented classes and methods for manipulating biomolecular structures (Doerr2016). It is built on top of pdb2pqr/PROPKA and has two significant advantages that led to its selection for the PDBcharges tool: it correctly adds hydrogens to proteins and accounts ligands when calculating protonation states. The downside is that it can't add hydrogens to ligands, so ligands must contain hydrogens before MoleculeKit calculation. Documentation is available on the [Moleculekit](https://software.acellera.com/moleculekit/index.html) website, and the source code for Moleculekit is available on [GitHub](https://github.com/Acellera/moleculekit).
 
 <hr style="border: 0.5px solid;">
 
