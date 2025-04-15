@@ -131,7 +131,7 @@ ATOM      5  O   MET     1     -22.699 -18.157  -4.963 -0.6850 1.4000
 
 ### RDKit
 
-The RDKit is a collection of cheminformatics and machine-learning software (RDKit). One of the advantages of using RDKit for the PDBcharges tool is its extensive range of functions specifically designed for working with small molecules, such as ligands, as well as chemical bonds. However, its functionality for handling PDB files is limited, and it does not support mmCIF files. Documentation is available on the [RDKit](https://www.rdkit.org/docs/index.html) page and on [GitHub](https://github.com/rdkit/rdkit/tree/master/Docs).
+The RDKit is a collection of cheminformatics and machine-learning software. One of the advantages of using RDKit for the PDBcharges tool is its extensive range of functions specifically designed for working with small molecules, such as ligands, as well as chemical bonds. However, its functionality for handling PDB files is limited, and it does not support mmCIF files. Documentation is available on the [RDKit](https://www.rdkit.org/docs/index.html) page and on [GitHub](https://github.com/rdkit/rdkit/tree/master/Docs).
 
 ### Biopython
 
@@ -147,37 +147,40 @@ Hydride is an easy-to-use program and library built on top of the Biotite librar
 
 ### PDBFixer
 
-PDBFixer is an easy-to-use application for fixing problems in Protein Data Bank files in preparation for simulating them. PDBFixer is built on top of the OpenMM library (). The main benefit is that PDBFixer primarily focuses on eliminating common errors in protein structures that could interfere with the accurate calculation of partial atomic charges. More information about the application is available on[ GitHub](https://github.com/openmm/pdbfixer) and in[ the manual](https://htmlpreview.github.io/?https://github.com/openmm/pdbfixer/blob/master/Manual.html). 
+PDBFixer is an easy-to-use application for fixing problems in Protein Data Bank files in preparation for simulating them. PDBFixer is built on top of the OpenMM library (Eastman2017). The main benefit is that PDBFixer primarily focuses on eliminating common errors in protein structures that could interfere with the accurate calculation of partial atomic charges. More information about the application is available on[ GitHub](https://github.com/openmm/pdbfixer) and in[ the manual](https://htmlpreview.github.io/?https://github.com/openmm/pdbfixer/blob/master/Manual.html). 
 
 ### Dimorphite-DL
 
-Dimorphite-DL is a fast, accurate, accessible, and modular open-source program designed to enumerate small molecules' ionisation states. It adds hydrogen atoms to molecular representations as appropriate for a user-specified pH range [4]. The primary advantage of this tool is its ability to assign formal charges to molecules universally. However, it is limited to only accepting input in SMILES format. More information about the application is available on[ GitHub](https://github.com/durrantlab/dimorphite_dl) and the[ Dimorphite-DL](https://durrantlab.pitt.edu/dimorphite-dl/) website.
+Dimorphite-DL is a fast, accurate, accessible, and modular open-source program designed to enumerate small molecules' ionisation states. It adds hydrogen atoms to molecular representations as appropriate for a user-specified pH range (Ropp2019). The primary advantage of this tool is its ability to assign formal charges to molecules universally. However, it is limited to only accepting input in SMILES format. More information about the application is available on[ GitHub](https://github.com/durrantlab/dimorphite_dl) and the[ Dimorphite-DL](https://durrantlab.pitt.edu/dimorphite-dl/) website.
 
 ### MoleculeKit
 
-Moleculekit is a library that offers object-oriented classes and methods for manipulating biomolecular structures [5]. It is built on top of pdb2pqr/PROPKA and has two significant advantages that led to its selection for the PDBcharges tool: it correctly adds hydrogens to proteins and accounts for ligands when calculating protonation states. The downside is that it can't add hydrogens to ligands. Documentation is available on the[ Moleculekit](https://software.acellera.com/moleculekit/index.html) website, and the source code for Moleculekit is available on[ GitHub](https://github.com/Acellera/moleculekit).
+Moleculekit is a library that offers object-oriented classes and methods for manipulating biomolecular structures (Doerr2016). It is built on top of pdb2pqr/PROPKA and has two significant advantages that led to its selection for the PDBcharges tool: it correctly adds hydrogens to proteins and accounts for ligands when calculating protonation states. The downside is that it can't add hydrogens to ligands. Documentation is available on the [Moleculekit](https://software.acellera.com/moleculekit/index.html) website, and the source code for Moleculekit is available on [GitHub](https://github.com/Acellera/moleculekit).
 
 ### xtb
 
-Xtb is a semiempirical quantum chemistry software package based on the extended tight-binding (xTB) method. It is designed to provide efficient and accurate approximate quantum mechanical calculations for molecular systems. One of the main advantages of using it for PDBcharges is its high configurability, offering several levels of theory, including gfn-ff and gfn1-xtb. Documentation is available on the[ xtb](https://xtb-docs.readthedocs.io/en/latest/) website, and the source code for xtb is available on [GitHub](https://github.com/grimme-lab/xtb).
+Xtb is a semiempirical quantum chemistry software package based on the extended tight-binding (xTB) method. It is designed to provide efficient and accurate approximate quantum mechanical calculations for molecular systems (Bannwarth2021). One of the main advantages of using it for PDBcharges is its high configurability, offering several levels of theory, including gfn-ff and gfn1-xtb. Documentation is available on the [xtb](https://xtb-docs.readthedocs.io/en/latest/) website, and the source code for xtb is available on [GitHub](https://github.com/grimme-lab/xtb).
 
 ### Open Babel
 
-Open Babel is an open, collaborative project allowing search, convert, analyze, or store data from molecular modelling, chemistry, solid-state materials, biochemistry, or related areas. Its support for a large number of chemo bioinformatics formats is a great advantage for the PDBcharges tool. More information about the tool is available on the [Open Babel ](https://openbabel.org/)website, and the source code for xtb is available on [GitHub](https://github.com/openbabel/openbabel).
+Open Babel is an open, collaborative project allowing search, convert, analyze, or store data from molecular modelling, chemistry, solid-state materials, biochemistry, or related areas (O'Boyle2011). Its support for a large number of chemo bioinformatics formats is a great advantage for the PDBcharges tool. More information about the tool is available on the [Open Babel](https://openbabel.org/) website, and the source code for xtb is available on [GitHub](https://github.com/openbabel/openbabel).
 	
 ### CCD
 
-The Chemical Component Dictionary (CCD) is an external reference file describing all residue and small molecule components found in PDB entries. This dictionary includes comprehensive chemical information for standard and modified amino acids and nucleotides, as well as small molecule ligands and solvent molecules. The significant advantage is that it includes a pattern for all ligands in PDB, but it is important to note that it also contains several errors. More information about the dictionary is available on the[ PDB/CCD](https://www.wwpdb.org/data/ccd) website.
+The Chemical Component Dictionary (CCD) is an external reference file describing all residue and small molecule components found in PDB entries. This dictionary includes comprehensive chemical information for standard and modified amino acids and nucleotides, as well as small molecule ligands and solvent molecules (Berman2003). The significant advantage is that it includes a pattern for all ligands in PDB, but it is important to note that it also contains several errors. More information about the dictionary is available on the [PDB/CCD](https://www.wwpdb.org/data/ccd) website.
 
 ### GFN-FF
 
-GFN-FF is a completely automated partially polarizable generic force field for the accurate description of structures and dynamics of large molecules across the periodic table. It combines the speed of classical force fields with quantum mechanical accuracy. We have several advantages why we chose it for PDBcharges and that is because it is accurate, physically based, versatile and derived from QM. More information is available on the [xtb/GFN-FF](https://xtb-docs.readthedocs.io/en/latest/gfnff.html) website.
+GFN-FF is a completely automated partially polarizable generic force field for the accurate description of structures and dynamics of large molecules across the periodic table. It combines the speed of classical force fields with quantum mechanical accuracy (Spicher2020). We have several advantages why we chose it for PDBcharges and that is because it is accurate, physically based, versatile and derived from QM.
 
 ### GFN1-xTB
 
-GFN1-xTB is a semiempirical quantum mechanical method classified as an extended tight-binding model. It is designed to efficiently and accurately predict molecular and periodic system properties, including geometries, vibrational frequencies, and non-covalent interactions, covering most periodic table elements up to radon (Z = 86). We chose GFN1-xTB for PDBcharges because it is a fast and versatile semiempirical quantum mechanics method.
+GFN1-xTB is a semiempirical quantum mechanical method classified as an extended tight-binding model. It is designed to efficiently and accurately predict molecular and periodic system properties, including geometries, vibrational frequencies, and non-covalent interactions, covering most periodic table elements up to radon (Z = 86) (Grimme2017). We chose GFN1-xTB for PDBcharges because it is a fast and versatile semiempirical quantum mechanics method.
 
 ### Cover
+
+The EEM Cover approach builds on the principles of EEM Cutoff to split the EEM matrix into smaller matrices. However, EEM Cover generates fragments only for a subset of atoms in the molecule. The procedure selects fragment-generating atoms so that: (i) no two such atoms are connected to each other, and (ii) each atom in the molecule has at least one neighbor (within two bonds) which was selected. This procedure ensures that each atom in the molecule will eventually contribute to at least one fragment, and thus the entire volume of the molecule is covered (Raček2020). 
+
 
 ## Charge calculation workflow
 
@@ -195,11 +198,11 @@ The calculation of partial atomic charges has five phases:
 
 The computing part has its own [repository](https://github.com/sb-ncbr/PDBCharges).
 
+
+
 # Examples
 
 ## Example I: Phospholipase inhibited by ibuprofen
-![usecase1](https://github.com/user-attachments/assets/14133c6f-a4d9-4dd6-8de7-cca98e177cd0)
-
 
 Phospholipase A2 (PLA2) is a water-soluble enzyme responsible for the hydrolysis of the sn-2 ester bond of the phospholipid substrate (Six2000). PLA2 can be sourced from plants, mammals, snakes, and bee venoms. Depending on their cellular location, these enzymes are classified into three categories: cytosolic (cPLA2), calcium-independent (iPLA2), and secretory (sPLA2) (Schaloske2006). 
 
@@ -209,9 +212,10 @@ In studies, snake venom PLA2 has been shown to induce various pharmacological an
 
 The carboxyl group of ibuprofen interacts, creating an electrostatic bond to lysin (LYS 60) in phospholipase A2 and inhibiting its function. Based on this knowledge, we can develop therapeutics that can reduce the inflammatory reactions associated with snakebites.
 
-## Example II: Carbohydrate-binding lectin
-![usecase2](https://github.com/user-attachments/assets/c23ac731-52f0-4bbd-be6a-12598128e04e)
+![usecase1](https://github.com/user-attachments/assets/14133c6f-a4d9-4dd6-8de7-cca98e177cd0)
 
+
+## Example II: Carbohydrate-binding lectin
 
 _Pseudomonas aeruginosa_ is a gram-negative bacterium and an opportunistic pathogen that can infect almost every human tissue, especially when the immune system is compromised. It is commonly found in immunocompromised patients and is frequently associated with nosocomial infections. The bacteria colonise patients suffering from a number of chronic lung diseases, particularly those under assisted ventilation. Their infections are frequently fatal for cystic fibrosis patients (Mitchell2005, Mitchell2002). 
 
@@ -219,8 +223,11 @@ Carbohydrates play a significant role in infections since they are a target for 
 
 Typically, interactions between proteins and carbohydrates involve a combination of hydrogen bonds and hydrophobic contacts. However, PA-IIL stands out because it primarily interacts with fucose through coordination with calcium ions and hydrogen bonds (Adam2007). PA-IIL exhibits a high affinity for L-fucose. In the PA-IIL/fucose complex, the fucose residue locks onto a pair of calcium ions with three hydroxyl groups (chain C: FUC 1118) participating in coordinating these cations. This interaction results in a stable complex through extensive charge delocalisation. Unlike most protein-carbohydrate interactions, PA-IIL relies on ionic and coordination bonds with minimal hydrophobic bonds, presenting the structural role of calcium ions in stabilising the binding site. Consequently stabilisinging molecules involved in the pathogen-specific recognition of modified host cell components is of therapeutic value (Mitchell2002, Adam2007). Understanding and rationalising the structural and thermodynamic basis of interaction between lectins from pathogens and carbohydrates opens the door to designing high-affinity inhibitors. Furthermore, a detailed analysis of these interactions and insights into crucial amino acids responsible for affinity and specificity can lead to targeted protein engineering of carbohydrate-binding proteins, allowing for fine-tuning of their properties for applications in biotechnology, pharmacology, and bioanalysis (Adam2007).
 
+![usecase2](https://github.com/user-attachments/assets/c23ac731-52f0-4bbd-be6a-12598128e04e)
+
+
 ## Example III: Potassium channel
-![usecase3](https://github.com/user-attachments/assets/6213fd52-941f-4dbb-83d1-0e1c7ecfde42)
+
 
 
 Potassium channels are found in nearly all living cells. They facilitate the movement of potassium ions across cell membranes and play a crucial role in various cellular functions, including neuronal firing, muscle contraction, volume regulation, and hormone secretion. The kidneys are particularly important for potassium (K+) secretion, maintaining K+ homeostasis (Reyes1998). 
@@ -228,6 +235,10 @@ Potassium channels are found in nearly all living cells. They facilitate the mov
 TWIK-related acid-sensitive K+ channel-2 (TASK-2) is a pH-sensitive member of the two-pore domain K+ (K2P) channel family. It is essential for several biological processes by regulating the balance of K+ across cell membranes (Zhang2022). TASK2 is widely expressed in various cell types, including neurons, immune cells, chondrocytes, and epithelial cells in organs such as the kidney. This channel has been implicated in chemosensation, volume regulation, and ionic homeostasis. An increase in TASK2 expression is associated with breast cancer proliferation, while its loss of function is linked to Balkan endemic nephropathy. The physiological roles of TASK2 have been related to its modulation by changes in intracellular and extracellular pH. In the neurons of the retrotrapezoid nucleus, inhibition of TASK2 by protons from the extracellular and/or intracellular environment leads to depolarization of the cell, which increases spike frequency and enhances respiration. In the kidney proximal tubule, activation of TASK2 by extracellular alkalization that results from electrogenic bicarbonate secretion hyperpolarizes the cell to support further bicarbonate efflux (Li2020).
 
 The transmembrane regions of TASK2 are characterised by their non-polar nature and lack of charge, distinguishing them from the intracellular and extracellular domains of the protein.
+
+![usecase3](https://github.com/user-attachments/assets/6213fd52-941f-4dbb-83d1-0e1c7ecfde42)
+
+
 
 
 # Limitations
@@ -249,16 +260,21 @@ The transmembrane regions of TASK2 are characterised by their non-polar nature a
 
 If you encounter an error or have an idea for an improvement, please send a report to Ondrej Schindler ([ondrej.schindler@mail.muni.cz](mailto:ondrej.schindler@mail.muni.cz)) or open a [GitHub issue](https://github.com/sb-ncbr/PDBCharges_website/issues). Thank you!
 
+
 ## References
 
-* (RDKit) RDKit: Open-source cheminformatics. https://www.rdkit.org
 * (Cock2009) Cock, P.J.A. et al. Biopython: freely available Python tools for computational molecular biology and bioinformatics. Bioinformatics 2009 Jun 1; 25(11) 1422-3[ https://doi.org/10.1093/bioinformatics/btp163](https://doi.org/10.1093/bioinformatics/btp163) pmid:19304878
 * (Wojdyr2022) Wojdyr, M.. GEMMI: A library for structural biology. Journal of Open Source Software, 7(73), 4200, https://doi.org/10.21105/joss.04200 
 * (Kunzmann2022) Kunzmann, P. Anter, J. M. & Hamacher, K. Algorithms Mol. Biol. 2022;17:7. https://doi.org/10.1186/s13015-022-00215-x
 * (Ropp2019) Ropp PJ, Kaminsky JC, Yablonski S, Durrant JD. Dimorphite-DL: An open-source program for enumerating the ionization states of drug-like small molecules. J Cheminform 2019;11:14. doi:10.1186/s13321-019-0336-9
-* (Doerr2016) Doerr S., Matthew J. Harvey, Frank Noé, and Gianni De Fabritiis. HTMD: High-throughput molecular dynamics for molecular discovery. Journal of * Chemical Theory and Computation, 2016, 12 (4), pp 1845–1852.[ doi:10.1021/acs.jctc.6b00049](http://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00049)
-* Eastman P, Swails J, Chodera JD, McGibbon RT, Zhao Y, Beauchamp KA, Wang LP, Simmonett AC, Harrigan MP, Stern CD, Wiewiora RP, Brooks BR, Pande VS. OpenMM 7: Rapid development of high performance algorithms for molecular dynamics. PLoS Comput Biol. 2017 Jul 26;13(7):e1005659. doi: 10.1371/journal.pcbi.1005659. PMID: 28746339; PMCID: PMC5549999.
-
+* (Doerr2016) Doerr S., Matthew J. Harvey, Frank Noé, and Gianni De Fabritiis. HTMD: High-throughput molecular dynamics for molecular discovery. Journal of Chemical Theory and Computation, 2016, 12 (4), pp 1845–1852.[ doi:10.1021/acs.jctc.6b00049](http://pubs.acs.org/doi/abs/10.1021/acs.jctc.6b00049)
+* (Eastman2017) Eastman P, Swails J, Chodera JD, McGibbon RT, Zhao Y, Beauchamp KA, Wang LP, Simmonett AC, Harrigan MP, Stern CD, Wiewiora RP, Brooks BR, Pande VS. OpenMM 7: Rapid development of high performance algorithms for molecular dynamics. PLoS Comput Biol. 2017 Jul 26;13(7):e1005659. doi: 10.1371/journal.pcbi.1005659. PMID: 28746339; PMCID: PMC5549999
+* (Spicher2020) Spicher S, Grimme S. Robust Atomistic Modeling of Materials, Organometallic, and Biochemical Systems. Angew Chem Int Ed Engl. 2020 Sep 1;59(36):15665-15673. doi: 10.1002/anie.202004239. Epub 2020 May 18. PMID: 32343883; PMCID: PMC7267649
+* (Grimme2017) Grimme S, Bannwarth C, Shushkov P. A Robust and Accurate Tight-Binding Quantum Chemical Method for Structures, Vibrational Frequencies, and Noncovalent Interactions of Large Molecular Systems Parametrized for All spd-Block Elements (Z = 1-86). J Chem Theory Comput. 2017;13(5):1989-2009. doi:10.1021/acs.jctc.7b00118
+*  (Bannwarth2021) Bannwarth C, Caldeweyher E, Ehlert S, et al. Extended tight-binding quantum chemistry methods. WIREs Comput Mol Sci. 2021; 11:e1493. https://doi.org/10.1002/wcms.1493
+* (O'Boyle2011) O'Boyle NM, Banck M, James CA, Morley C, Vandermeersch T, Hutchison GR. Open Babel: An open chemical toolbox. J Cheminform. 2011 Oct 7;3:33. doi: 10.1186/1758-2946-3-33. PMID: 21982300; PMCID: PMC3198950
+* (Berman2003) Berman H, Henrick K, Nakamura H. Announcing the worldwide Protein Data Bank. Nat Struct Biol. 2003;10(12):980. doi:10.1038/nsb1203-980
+* (Raček2020) Raček T, Schindler O, Toušek D, Horský V, Berka K, Koča J, Svobodová R. Atomic Charge Calculator II: web-based tool for the calculation of partial atomic charges. Nucleic Acids Res. 2020 Jul 2;48(W1):W591-W596. doi: 10.1093/nar/gkaa367. PMID: 32402071; PMCID: PMC7319571
 * (Six2000) Six DA, Dennis EA. The expanding superfamily of phospholipase A(2) enzymes: classification and characterization. Biochim Biophys Acta. 2000;1488(1-2):1-19. doi:10.1016/s1388-1981(00)00105-0
 * (Schaloske2006) Schaloske RH, Dennis EA. The phospholipase A2 superfamily and its group numbering system. Biochim Biophys Acta. 2006;1761(11):1246-1259. doi:10.1016/j.bbalip.2006.07.011
 * (Gowda1994) Gowda TV, Middlebrook JL. Monoclonal antibodies to VRV-PL-VIIIa, a basic multitoxic phospholipase A2 from Vipera russelli venom. Toxicon. 1994;32(8):955-964. doi:10.1016/0041-0101(94)90374-3
